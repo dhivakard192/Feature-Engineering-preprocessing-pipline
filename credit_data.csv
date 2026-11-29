@@ -1,0 +1,101 @@
+age,annual_income,loan_amount,credit_score,employment_status,home_ownership,education,target
+25,127922.0,23243,500.0,Self-employed,Own,Graduate,0
+58,44388.0,54698,755.0,Unemployed,Mortgage,Graduate,0
+53,124247.0,30714,305.0,Salaried,Mortgage,High School,0
+42,18971.0,42583,793.0,Salaried,Rent,High School,0
+42,123184.0,28530,599.0,Salaried,Mortgage,High School,0
+63,121874.0,17420,377.0,,Own,Graduate,0
+25,121008.0,46326,466.0,Salaried,Rent,High School,0
+55,105760.0,58213,605.0,,Own,Graduate,0
+30,80247.0,17284,473.0,Salaried,Mortgage,Graduate,0
+25,111082.0,47168,359.0,Salaried,Mortgage,Graduate,1
+46,54580.0,17146,666.0,Self-employed,Mortgage,Postgraduate,0
+68,121057.0,43580,670.0,Salaried,Own,Graduate,0
+57,91345.0,47763,365.0,Salaried,Mortgage,Postgraduate,1
+58,78577.0,28063,454.0,Self-employed,Own,Postgraduate,0
+56,84740.0,44742,434.0,Self-employed,Mortgage,Postgraduate,0
+59,93074.0,17790,663.0,Self-employed,Own,Postgraduate,0
+46,22918.0,6596,702.0,Salaried,Rent,Graduate,0
+27,36453.0,7590,700.0,Salaried,Rent,Graduate,0
+62,50403.0,27927,817.0,Unemployed,Rent,High School,0
+43,33118.0,54351,723.0,Salaried,Rent,Graduate,0
+45,76029.0,9399,476.0,Salaried,Own,High School,0
+39,106229.0,28435,359.0,Salaried,Own,Postgraduate,0
+29,104385.0,42834,638.0,Self-employed,Rent,Postgraduate,0
+66,80185.0,13737,804.0,Unemployed,Own,High School,0
+59,,43854,837.0,Salaried,Own,Postgraduate,0
+52,92611.0,19745,426.0,Unemployed,Rent,High School,0
+40,,48903,430.0,Salaried,Own,Postgraduate,1
+61,118980.0,35595,320.0,Salaried,Own,High School,1
+47,93847.0,33721,377.0,Self-employed,Own,Graduate,0
+42,101783.0,12252,605.0,Salaried,Own,Graduate,0
+43,92629.0,28866,601.0,Salaried,Mortgage,Postgraduate,0
+32,91073.0,51684,504.0,Salaried,Rent,Graduate,1
+25,29954.0,3132,470.0,Unemployed,Own,Postgraduate,1
+48,91815.0,45994,757.0,Salaried,Own,Postgraduate,0
+64,122929.0,30580,553.0,Unemployed,Rent,High School,1
+24,58121.0,43729,745.0,Self-employed,Mortgage,Postgraduate,0
+63,97575.0,40471,830.0,Salaried,Rent,Postgraduate,0
+61,22067.0,27061,474.0,Self-employed,Rent,Graduate,0
+34,63870.0,19903,,Salaried,Mortgage,Postgraduate,0
+51,75647.0,38384,825.0,Salaried,Mortgage,Postgraduate,0
+29,147722.0,10133,649.0,Self-employed,Mortgage,Postgraduate,0
+58,46325.0,35878,460.0,Self-employed,Mortgage,Postgraduate,1
+55,54504.0,7492,642.0,Salaried,Mortgage,Graduate,0
+38,71926.0,39691,583.0,Salaried,Own,High School,1
+24,149032.0,38467,798.0,Self-employed,Mortgage,Postgraduate,0
+68,130650.0,6897,441.0,Self-employed,Rent,Graduate,0
+42,22579.0,45935,846.0,Self-employed,Own,Graduate,0
+64,48880.0,26117,815.0,Salaried,Own,High School,0
+54,126461.0,47640,399.0,Salaried,Mortgage,High School,1
+59,25696.0,4413,,Salaried,Mortgage,High School,0
+58,130949.0,12408,593.0,Self-employed,Own,Postgraduate,0
+30,55142.0,30651,324.0,Self-employed,Own,High School,0
+38,139130.0,12917,464.0,Salaried,Rent,High School,0
+43,56754.0,21132,539.0,Salaried,Mortgage,Postgraduate,0
+45,75330.0,40315,834.0,Salaried,Own,Graduate,0
+23,105373.0,10382,846.0,Self-employed,Own,Graduate,0
+47,34669.0,41307,383.0,Self-employed,Mortgage,Postgraduate,1
+28,91528.0,7997,791.0,Salaried,Own,Graduate,0
+57,84662.0,12160,350.0,Salaried,Rent,High School,0
+54,121475.0,36083,712.0,Salaried,Rent,Postgraduate,0
+66,149487.0,48022,765.0,Salaried,Rent,High School,0
+57,105690.0,11894,790.0,Self-employed,Mortgage,Graduate,0
+38,72013.0,19399,423.0,Salaried,Rent,Postgraduate,1
+68,71643.0,55657,792.0,Salaried,Rent,Postgraduate,0
+41,73170.0,59402,363.0,Unemployed,Own,Graduate,1
+36,125451.0,35702,585.0,Salaried,Mortgage,Postgraduate,1
+65,60400.0,27928,558.0,Salaried,Own,Graduate,1
+39,40040.0,22118,474.0,Salaried,Mortgage,Graduate,1
+24,62126.0,37522,312.0,Salaried,Mortgage,High School,1
+44,20998.0,36273,725.0,Salaried,Rent,Graduate,0
+59,32010.0,19095,484.0,Salaried,Mortgage,Graduate,1
+30,29886.0,3322,664.0,Salaried,Own,Postgraduate,0
+43,119845.0,10787,526.0,Salaried,Own,High School,0
+27,113352.0,57597,505.0,Salaried,Rent,Postgraduate,0
+54,109974.0,26253,788.0,Self-employed,Own,Postgraduate,0
+44,78968.0,29974,352.0,Salaried,Mortgage,Postgraduate,0
+37,112652.0,29092,705.0,Salaried,Own,Graduate,0
+32,39288.0,47399,711.0,Salaried,Rent,High School,0
+48,136882.0,5767,509.0,Self-employed,Own,High School,0
+53,,6798,444.0,Self-employed,Mortgage,Postgraduate,0
+67,141823.0,17999,302.0,Salaried,Mortgage,Postgraduate,0
+42,38105.0,30226,816.0,Salaried,Rent,Graduate,0
+28,83648.0,40925,,Salaried,Mortgage,High School,0
+61,109914.0,30461,432.0,Salaried,Mortgage,High School,0
+51,83423.0,27588,317.0,Salaried,Rent,Graduate,0
+55,76893.0,56394,367.0,Salaried,Mortgage,Graduate,0
+25,39940.0,11339,337.0,,Own,High School,0
+36,68295.0,35160,757.0,Salaried,Own,Postgraduate,0
+58,49517.0,33450,791.0,Salaried,Own,Graduate,0
+61,57799.0,29462,384.0,Salaried,Mortgage,High School,0
+42,108249.0,48841,711.0,Self-employed,Mortgage,High School,0
+60,101197.0,17484,398.0,Salaried,Mortgage,Graduate,0
+62,98150.0,57319,502.0,Unemployed,Mortgage,Postgraduate,1
+39,65759.0,21231,630.0,Salaried,Mortgage,Postgraduate,0
+65,144680.0,33610,696.0,Self-employed,Rent,Graduate,0
+35,29569.0,32199,781.0,Unemployed,Rent,High School,1
+32,63222.0,51287,324.0,Unemployed,Mortgage,Postgraduate,1
+54,33576.0,27457,408.0,Self-employed,Own,Graduate,1
+52,62740.0,18504,454.0,Self-employed,Rent,High School,0
+27,144971.0,3253,470.0,Self-employed,Rent,Graduate,0
